@@ -25,6 +25,7 @@ public class BaseTest extends CommonPageCMS {
          System.out.println("Actual window size: " + driver.manage().window().getSize());
       } else {
          driver.manage().window().maximize();
+	   System.out.println("Browser Maximized");
       }
       DriverManager.setDriver(driver);
    }
@@ -46,6 +47,10 @@ public class BaseTest extends CommonPageCMS {
       }
       DriverManager.setDriver(driver);
       return DriverManager.getDriver();
+   }
+   
+   public void printMyself(){
+	   System.out.println("printMyself");
    }
 
 }
