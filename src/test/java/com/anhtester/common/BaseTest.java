@@ -28,6 +28,7 @@ public class BaseTest extends CommonPageCMS {
 	   System.out.println("Browser Maximized");
       }
       DriverManager.setDriver(driver);
+	  System.out.println("Driver Setup Done");
    }
 
    @AfterMethod(alwaysRun = true)
