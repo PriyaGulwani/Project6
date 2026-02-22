@@ -45,6 +45,7 @@ public class BaseTest extends CommonPageCMS {
          System.out.println("Actual window size: " + driver.manage().window().getSize());
       } else {
          driver.manage().window().maximize();
+		  System.out.println("window Max");
       }
       DriverManager.setDriver(driver);
       return DriverManager.getDriver();
