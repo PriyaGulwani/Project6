@@ -26,11 +26,13 @@ public class BaseTest extends CommonPageCMS {
       } else {
          driver.manage().window().maximize();
 	   System.out.println("Browser Maximized");
+	   driver.navigate().back();
+	   drive.navigate().forward();
+	
       }
       DriverManager.setDriver(driver);
 	  System.out.println("Driver Setup Done");
    }
-
    @AfterMethod(alwaysRun = true)
    public void closeDriver() {
       WebUI.stopSoftAssertAll();
