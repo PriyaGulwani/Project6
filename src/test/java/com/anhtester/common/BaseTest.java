@@ -28,6 +28,7 @@ public class BaseTest extends CommonPageCMS {
 	   System.out.println("Browser Maximized");
 	   driver.navigate().back();
 	   drive.navigate().forward();
+	   System.out.println("new message by tanay");
 	
       }
       DriverManager.setDriver(driver);
